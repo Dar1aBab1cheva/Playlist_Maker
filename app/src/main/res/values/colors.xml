@@ -20,6 +20,16 @@
     <color name="background_light">#FFFFFF</color>
     <color name="background_dark">#1A1B22</color>
     <color name="track_subtitle_color">#AEAFB4</color>
-    <color name="player_button_bg">#401A1B22</color>   <!-- боковые: тёмный + 25% -->
-    <color name="player_button_play_bg">#1A1B22</color> <!-- Play: сплошной тёмный -->
+    <color name="player_button_bg">#401A1B22</color>
+    <color name="player_button_play_bg">#1A1B22</color>
+
+    <!-- Для табов и кнопки "Новый плейлист" (светлая тема) -->
+    <color name="tab_indicator">@color/yp_black</color>
+    <color name="button_primary">@color/yp_black</color>
+    <color name="button_on_primary">@color/yp_white</color>
+
+    <!-- Для тёмной темы -->
+    <color name="button_primary_dark">@color/yp_white</color>
+    <color name="button_on_primary_dark">@color/yp_black</color>
+
 </resources>
