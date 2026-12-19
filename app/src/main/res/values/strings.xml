@@ -47,5 +47,12 @@
     <string name="theme_dark">Тёмная</string>
     <string name="theme_system">Системная</string>
     <string name="theme_title">Тема</string>
+    <!-- Media screen -->
+    <string name="media">Медиатека</string>
+    <string name="favorites">Избранные треки</string>
+    <string name="playlists">Плейлисты</string>
+    <string name="new_playlist">Новый плейлист</string>
+    <string name="empty_favorites_message">Ваша медиатека пуста</string>
+    <string name="empty_playlists_message">Вы не создали\nни одного плейлиста</string>
 
 </resources>

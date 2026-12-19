@@ -64,4 +64,8 @@ dependencies {
     implementation("androidx.activity:activity-ktx:1.7.2")
     implementation("io.insert-koin:koin-android:3.3.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+    // Fragment
+    implementation("androidx.fragment:fragment-ktx:1.6.2")
+    // ViewPager2
+    implementation("androidx.viewpager2:viewpager2:1.0.0")
 }

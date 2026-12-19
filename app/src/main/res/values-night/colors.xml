@@ -6,4 +6,9 @@
     <color name="track_subtitle_color">#FFFFFF</color>
     <color name="player_button_bg">#40FFFFFF</color>   <!-- боковые: белый + 25% -->
     <color name="player_button_play_bg">#FFFFFF</color> <!-- Play: сплошной белый -->
+    <color name="tab_indicator">#FFFFFF</color>
+
+    <!-- Для кнопки "Новый плейлист" (тёмная тема) -->
+    <color name="button_primary">#FFFFFF</color>
+    <color name="button_on_primary">#1A1B22</color>
 </resources>

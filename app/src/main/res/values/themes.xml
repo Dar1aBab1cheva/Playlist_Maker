@@ -5,7 +5,6 @@
         <item name="colorPrimary">@color/yp_blue</item>       <!-- Синий фон -->
         <item name="colorOnPrimary">@color/white</item>       <!-- Белый текст/иконки на главном экране -->
 
-        <!-- ОСТАЛЬНЫЕ ЭКРАНЫ (Поиск, Настройки) -->
         <item name="colorSurface">@color/yp_white</item>      <!-- Белый фон -->
         <item name="colorOnSurface">@color/yp_black</item>    <!-- Чёрный текст -->
 
